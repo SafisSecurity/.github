@@ -73,7 +73,7 @@ The internet continues to evolve every day, and so do the threats that exist wit
 
 ## 🧩 CLARUS (WIP)
 
-Clarus is a browser extension that is designed to keep users safe while browsing the web.
+Clarus is a browser extension designed to help users browse the web more safely.
 
 Clarus analyzes websites, identifies potential risks, and provides users with a safety rating alongside an explanation of how that conclusion was reached through its detection system.
 
